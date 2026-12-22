@@ -17,14 +17,34 @@ Click **Log out of InPost** under the photo to delete the login from Firefox.
 
 Firefox turns add-ons off in private windows by default. To use the add-on there, open `about:addons`, select the add-on, and set **Run in Private Windows** to **Allow**.
 
-## Install from source
+## Install
 
-1. Open `about:debugging#/runtime/this-firefox`.
+The add-on needs Firefox 140 or later, or Firefox for Android 142 or later. Version 1.0.4 works on both.
+
+Download the signed `.xpi` file from the [Releases page](https://github.com/Mihey-Matev/inpost-browser-delivery-proof-photo/releases). Mozilla has signed this file, so Firefox keeps the add-on after a restart. The add-on does not update itself. To update it, install the new `.xpi` file in the same way.
+
+### Desktop
+
+1. Open `about:addons`.
+2. Click the gear icon, then **Install Add-on From File**.
+3. Select the `.xpi` file and confirm.
+
+### Android
+
+1. Save the `.xpi` file on the phone.
+2. In Firefox, open **Settings**, then **About Firefox**.
+3. Tap the Firefox logo five times. This turns on a hidden menu.
+4. Go back to **Settings** and tap **Install extension from file**.
+5. Select the `.xpi` file and confirm.
+
+If the option does not appear, update Firefox and try again.
+
+### Run from source
+
+1. In desktop Firefox, open `about:debugging#/runtime/this-firefox`.
 2. Click **Load Temporary Add-on** and select `plugin/src/manifest.json`.
 
-Firefox removes a temporary add-on when it closes. A permanent install needs a package that Mozilla has signed.
-
-The add-on needs Firefox 140 or later. The manifest also allows Firefox for Android 142 or later, but nobody has tested the add-on there yet.
+Firefox removes a temporary add-on when it closes.
 
 ## Privacy
 
