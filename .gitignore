@@ -4,3 +4,9 @@
 
 # Firefox profiles that an interrupted test can leave behind
 /test/run-*/
+
+# Local debug helper that reads your token; never published
+/show-live-requests.py
+
+__pycache__
+
