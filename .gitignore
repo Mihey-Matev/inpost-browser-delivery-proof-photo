@@ -1,0 +1,6 @@
+# Packages for addons.mozilla.org, built from plugin/src
+*.zip
+*.xpi
+
+# Firefox profiles that an interrupted test can leave behind
+/test/run-*/

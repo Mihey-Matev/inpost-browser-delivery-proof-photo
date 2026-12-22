@@ -1,0 +1,60 @@
+/* On wide screens, InPost limits the height of the card and centres its content.
+   A photo is taller than that limit and would spill out of both ends of the card. */
+:has(> * > #inpost-photo-box) {
+  max-height: none;
+}
+
+#inpost-photo-box {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 14px;
+}
+
+#inpost-photo-box img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 8px;
+}
+
+#inpost-photo-box p {
+  margin: 8px 0;
+}
+
+#inpost-photo-box input {
+  box-sizing: border-box;
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 8px;
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  font-size: 16px;
+}
+
+#inpost-photo-box .inpost-photo-button {
+  width: 100%;
+  padding: 8px 16px;
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#inpost-photo-box .inpost-photo-link {
+  margin: 4px 8px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.inpost-photo-hidden {
+  display: none !important;
+}
